@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A practice blog page that uses semantic HTML5 tags.">
+  <title>Semantic Tags - Simple Tech Blog</title>
+</head>
+<body>
+
+  <!-- header: top part of the page (logo, title, intro) -->
+  <header>
+    <h1>Simple Tech Blog</h1>
+    <p>Easy explanations of web development topics</p>
+
+    <!-- nav: main navigation links -->
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="#html-article">HTML</a></li>
+        <li><a href="#forms-article">Forms</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <hr>
+
+  <!-- main: the unique main content of the page (only one per page) -->
+  <main>
+
+    <!-- article: a self-contained piece of content that makes sense on its own -->
+    <article id="html-article">
+      <header>
+        <h2>Why Semantic HTML Matters</h2>
+        <p>Posted on <time datetime="2026-11-16">16 November 2026</time> by Admin</p>
+      </header>
+
+      <section>
+        <h3>What are semantic tags?</h3>
+        <p>
+          Semantic tags describe the <em>meaning</em> of the content they wrap,
+          unlike <code>&lt;div&gt;</code> which says nothing about its content.
+        </p>
+      </section>
+
+      <section>
+        <h3>Why use them?</h3>
+        <ul>
+          <li>Better SEO: search engines understand the page structure.</li>
+          <li>Better accessibility: screen readers can jump between sections.</li>
+          <li>Cleaner, easier-to-read code.</li>
+        </ul>
+      </section>
+
+      <figure>
+        <img src="sample.svg" alt="Sample landscape used as an illustration" width="250">
+        <figcaption>An illustration inside an article.</figcaption>
+      </figure>
+
+      <footer>
+        <p>Tags: HTML, SEO, Accessibility</p>
+      </footer>
+    </article>
+
+    <hr>
+
+    <article id="forms-article">
+      <header>
+        <h2>Tips for Better Forms</h2>
+        <p>Posted on <time datetime="2026-11-10">10 November 2026</time> by Admin</p>
+      </header>
+      <p>Always connect each input with a <code>label</code> and use the correct input type.</p>
+      <p>Read the full example in <a href="4-forms.html">the forms practice page</a>.</p>
+    </article>
+
+  </main>
+
+  <!-- aside: related content, side information -->
+  <aside>
+    <h2>Related Links</h2>
+    <ul>
+      <li><a href="1-introduction.html">HTML introduction</a></li>
+      <li><a href="2-image.html">Image tag</a></li>
+      <li><a href="3-table.html">Tables</a></li>
+    </ul>
+  </aside>
+
+  <hr>
+
+  <!-- section with its own heading for contact info; address is for contact details -->
+  <section id="contact">
+    <h2>Contact</h2>
+    <address>
+      Simple Tech Blog<br>
+      Rajkot, Gujarat, India<br>
+      Email: <a href="mailto:hello@example.com">hello@example.com</a>
+    </address>
+  </section>
+
+  <hr>
+
+  <!-- footer: bottom part of the page (copyright, links) -->
+  <footer>
+    <p>&copy; 2026 Simple Tech Blog. All rights reserved.</p>
+    <nav>
+      <a href="#">Privacy</a> |
+      <a href="#">Terms</a>
+    </nav>
+  </footer>
+
+</body>
+</html>

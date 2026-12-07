@@ -1,0 +1,94 @@
+﻿
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Selectors</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header id="main-header">
+        <h1>Employee Directory</h1>
+        <p>Learning CSS Selectors</p>
+    </header>
+
+    <main>
+
+        <!-- Element, class, ID and grouping selectors -->
+        <section>
+            <h2>Employee Details</h2>
+
+            <article class="employee" id="employee-one">
+                <h3>Hardik</h3>
+                <p class="department">Development</p>
+                <p>Experience: 2 Years</p>
+            </article>
+
+            <article class="employee">
+                <h3>Rahul</h3>
+                <p class="department">Design</p>
+                <p>Experience: 3 Years</p>
+            </article>
+        </section>
+
+        <!-- Attribute selectors -->
+        <section>
+            <h2>Search Employees</h2>
+
+            <input type="text" placeholder="Enter employee name">
+            <input type="email" placeholder="Enter email">
+
+            <button type="submit">Search</button>
+        </section>
+
+        <!-- Combinator selectors -->
+        <section class="employee-info">
+            <h2>Employee Information</h2>
+
+            <div class="details">
+                <p>Employee ID: 101</p>
+
+                <div>
+                    <p>Department: Development</p>
+                </div>
+
+                <p>Location: Surat</p>
+            </div>
+
+            <p class="note">Additional information</p>
+            <p>Contact HR for more details.</p>
+        </section>
+
+        <!-- Pseudo-classes -->
+        <section>
+            <h2>Employee Actions</h2>
+
+            <button class="action-button">View Profile</button>
+
+            <ul class="employee-list">
+                <li>Hardik</li>
+                <li>Rahul</li>
+                <li>Amit</li>
+                <li>Priya</li>
+            </ul>
+        </section>
+
+        <!-- Specificity -->
+        <section>
+            <h2>Specificity Example</h2>
+
+            <p class="priority-text" id="priority">
+                Understanding CSS Specificity
+            </p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>CSS Selectors Practice</p>
+    </footer>
+
+</body>
+</html>

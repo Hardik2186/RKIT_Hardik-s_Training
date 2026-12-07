@@ -1,0 +1,183 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <title>Bootstrap Setup</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="container mt-4">
+
+        <button class="btn btn-primary">Add</button>
+
+        <button class="btn btn-success">Approve</button>
+
+        <button class="btn btn-danger">Delete</button>
+
+        <button class="btn btn-warning">Update</button>
+
+        <button class="btn btn-outline-primary">View</button>
+
+    </div>
+
+    <div class="container mt-4">
+        <div class="row g-3">
+            <div class="col-md-6">
+                <div class="card">
+                    <div class="card-body">
+                        <h5 class="card-title">
+                            Total Employees
+                        </h5>
+
+                        <h2>150</h2>
+
+                        <a href="#" class="btn btn-primary">
+                            View Employees
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="card">
+                    <div class="card-body">
+
+                        <h5 class="card-title">
+                            Pending Claims
+                        </h5>
+
+                        <h2>15</h2>
+                        <a href="#" class="btn btn-warning">
+                            View Claims
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="container mt-4">
+        <h3>Employee Records</h3>
+        <div class="table-responsive">
+            <table class="table table-striped table-hover table-bordered">
+                <thead class="table-dark">
+                    <tr>
+                        <th>ID</th>
+                        <th>Name</th>
+                        <th>Department</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>101</td>
+                        <td>Hardik</td>
+                        <td>IT</td>
+                        <td>
+                            <span class="badge bg-success">Active</span>
+                        </td>
+                    </tr>
+
+                    <tr>
+                        <td>102</td>
+                        <td>Rahul</td>
+                        <td>HR</td>
+                        <td>
+                            <span class="badge bg-warning">Pending</span>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+    <div class="container mt-4">
+        <h3>Add Employee</h3>
+        <div class="row g-3">
+            <div class="col-md-6">
+                <label class="form-label"> Employee Name</label>
+                <input type="text" class="form-control" placeholder="Enter name">
+            </div>
+
+            <div class="col-md-6">
+                <label class="form-label"> Email </label>
+                <input type="email" class="form-control" placeholder="Enter email">
+            </div>
+
+            <div class="col-md-6">
+                <label class="form-label"> Department </label>
+                <select class="form-select">
+                    <option>Select Department</option>
+                    <option>IT</option>
+                    <option>HR</option>
+                    <option>Finance</option>
+                </select>
+            </div>
+            <div class="col-md-6">
+                <label class="form-label"> Employee ID </label>
+                <input type="number" class="form-control" placeholder="Enter ID">
+            </div>
+            <div class="col-12">
+                <button class="btn btn-primary">
+                    Save Employee
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <div class="container mt-4">
+        <div class="dropdown">
+            <button class="btn btn-secondary dropdown-toggle" data-bs-toggle="dropdown">
+                Employee Actions
+            </button>
+            <ul class="dropdown-menu">
+                <li>
+                    <a class="dropdown-item" href="#">View</a>
+                </li>
+                <li>
+                    <a class="dropdown-item" href="#">Edit</a>
+                </li>
+                <li>
+                    <a class="dropdown-item" href="#">Delete</a>
+                </li>
+            </ul>
+        </div>
+    </div>
+
+    <div class="container mt-4">
+        <!-- toggle opens model and target is delete model.-->
+        <button class="btn btn-danger" data-bs-toggle="modal" data-bs-target="#deleteModal">
+            Delete Employee
+        </button>
+        <div class="modal fade" id="deleteModal">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title">
+                            Delete Employee
+                        </h5>
+                        <button class="btn-close" data-bs-dismiss="modal">
+                        </button>
+                    </div>
+                    <div class="modal-body">
+                        Are you sure you want to delete this employee?
+                    </div>
+                    <div class="modal-footer">
+                        <button class="btn btn-secondary"
+                                data-bs-dismiss="modal">
+                            Cancel
+                        </button>
+                        <button class="btn btn-danger">
+                            Delete
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

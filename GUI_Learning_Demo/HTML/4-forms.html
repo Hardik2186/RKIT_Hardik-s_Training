@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Forms Practice</title>
+</head>
+<body>
+  <h1>HTML Forms</h1>
+  <p>
+    These forms send data to <code>httpbin.org</code>, a free testing site that simply shows you
+    what you submitted. You need an internet connection to see the result page.
+  </p>
+
+  <h2>1. Student Registration Form (POST)</h2>
+  <!-- action = where data is sent, method = how it is sent -->
+  <form action="https://httpbin.org/post" method="post">
+
+    <fieldset>
+      <legend>Personal Details</legend>
+
+      <label for="fullname">Full name:</label>
+      <input type="text" id="fullname" name="fullname" placeholder="Enter your name" required>
+      <br><br>
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" required>
+      <br><br>
+
+      <label for="password">Password (min 6 characters):</label>
+      <input type="password" id="password" name="password" minlength="6" required>
+      <br><br>
+
+      <label for="age">Age (18-60):</label>
+      <input type="number" id="age" name="age" min="18" max="60">
+      <br><br>
+
+      <label for="dob">Date of birth:</label>
+      <input type="date" id="dob" name="dob">
+      <br><br>
+
+      <label for="phone">Mobile (10 digits):</label>
+      <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" title="Enter exactly 10 digits">
+      <br><br>
+
+      <label for="website">Website:</label>
+      <input type="url" id="website" name="website" placeholder="https://example.com">
+    </fieldset>
+    <br>
+
+    <fieldset>
+      <legend>Choices</legend>
+
+      <p>Gender:</p>
+      <input type="radio" id="male" name="gender" value="male">
+      <label for="male">Male</label>
+      <input type="radio" id="female" name="gender" value="female">
+      <label for="female">Female</label>
+      <input type="radio" id="other" name="gender" value="other">
+      <label for="other">Other</label>
+
+      <p>Hobbies:</p>
+      <input type="checkbox" id="reading" name="hobbies" value="reading">
+      <label for="reading">Reading</label>
+      <input type="checkbox" id="music" name="hobbies" value="music">
+      <label for="music">Music</label>
+      <input type="checkbox" id="sports" name="hobbies" value="sports">
+      <label for="sports">Sports</label>
+
+      <p>
+        <label for="course">Course:</label>
+        <select id="course" name="course">
+          <option value="">-- Select --</option>
+          <option value="web">Web Development</option>
+          <option value="data">Data Science</option>
+          <option value="design">Design</option>
+        </select>
+      </p>
+
+      <p>
+        <label for="colour">Favourite colour:</label>
+        <input type="color" id="colour" name="colour" value="#3366cc">
+      </p>
+
+      <p>
+        <label for="rating">Rate this course (1-10):</label>
+        <input type="range" id="rating" name="rating" min="1" max="10" value="5">
+      </p>
+    </fieldset>
+    <br>
+
+    <label for="about">About you:</label><br>
+    <textarea id="about" name="about" rows="4" cols="40" placeholder="Write something..."></textarea>
+    <br><br>
+
+    <label for="photo">Upload photo:</label>
+    <input type="file" id="photo" name="photo" accept="image/*">
+    <br><br>
+
+    <input type="hidden" name="formName" value="registration">
+
+    <input type="checkbox" id="agree" name="agree" required>
+    <label for="agree">I agree to the terms and conditions</label>
+    <br><br>
+
+    <button type="submit">Register</button>
+    <button type="reset">Clear form</button>
+  </form>
+
+  <hr>
+
+  <h2>2. Search Form (GET)</h2>
+  <!-- With GET the data appears in the URL after the ? -->
+  <form action="https://httpbin.org/get" method="get">
+    <label for="q">Search:</label>
+    <input type="search" id="q" name="q" placeholder="Type a keyword">
+    <button type="submit">Search</button>
+  </form>
+  <p>After you submit, look at the address bar: you will see something like <code>?q=your-keyword</code>.</p>
+
+  <hr>
+
+  <h2>3. Login Form (POST)</h2>
+  <form action="https://httpbin.org/post" method="post">
+    <label for="user">Username:</label>
+    <input type="text" id="user" name="username" required>
+    <br><br>
+    <label for="pass">Password:</label>
+    <input type="password" id="pass" name="password" required>
+    <br><br>
+    <button type="submit">Login</button>
+  </form>
+
+  <h2>GET vs POST</h2>
+  <table border="1" cellpadding="6">
+    <tr>
+      <th></th>
+      <th>GET</th>
+      <th>POST</th>
+    </tr>
+    <tr>
+      <td>Data location</td>
+      <td>Visible in the URL</td>
+      <td>Sent in the request body</td>
+    </tr>
+    <tr>
+      <td>Best for</td>
+      <td>Searching, filtering</td>
+      <td>Logins, registrations, uploads</td>
+    </tr>
+    <tr>
+      <td>Security</td>
+      <td>Not for sensitive data</td>
+      <td>Better for sensitive data</td>
+    </tr>
+    <tr>
+      <td>Bookmarkable</td>
+      <td>Yes</td>
+      <td>No</td>
+    </tr>
+  </table>
+
+  <p><a href="index.html">Back to home</a></p>
+</body>
+</html>

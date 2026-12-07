@@ -1,0 +1,100 @@
+﻿
+/* Basic styling */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Header - Flexbox */
+.header {
+    background-color: #1e293b;
+    color: white;
+    padding: 15px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Dashboard layout - Grid */
+.dashboard {
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    min-height: 500px;
+}
+
+/* Sidebar */
+.sidebar {
+    background-color: #e2e8f0;
+    padding: 20px;
+}
+
+    /* Navigation - Flexbox */
+    .sidebar nav {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .sidebar a {
+        text-decoration: none;
+        color: #1e293b;
+    }
+
+/* Main content */
+.main-content {
+    background-color: #f8fafc;
+    padding: 25px;
+}
+
+/* Dashboard cards - Grid */
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.card {
+    background-color: #dbeafe;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+/* Recent activity */
+.recent-activity {
+    background-color: white;
+    padding: 20px;
+    margin-top: 25px;
+}
+
+/* Footer */
+.footer {
+    background-color: #1e293b;
+    color: white;
+    padding: 15px;
+    text-align: center;
+}
+
+
+/* Card hover transition */
+.card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+    .card:hover {
+        transform: translateY(-50px);
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    }
+
+    /* Scale example */
+    .card:first-child:hover {
+        transform: scale(1.05);
+    }
+
+    /* Rotate example */
+    .card:last-child:hover {
+        transform: rotate(2deg);
+    }

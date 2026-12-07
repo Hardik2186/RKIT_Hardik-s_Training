@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Table Tag Practice</title>
+</head>
+<body>
+  <h1>HTML Tables</h1>
+
+  <h2>1. Basic table</h2>
+  <!-- border="1" is old-style now we use css instead of it -->
+  <table border="1">
+    <tr>
+      <th>Name</th>
+      <th>Age</th>
+      <th>City</th>
+    </tr>
+    <tr>
+      <td>Amit</td>
+      <td>20</td>
+      <td>Rajkot</td>
+    </tr>
+    <tr>
+      <td>Priya</td>
+      <td>22</td>
+      <td>Ahmedabad</td>
+    </tr>
+  </table>
+
+  <h2>2. Proper structure: caption, thead, tbody, tfoot</h2>
+  <table border="1" cellpadding="6">
+    <caption>Monthly Expenses</caption>
+    <thead>
+      <tr>
+        <th scope="col">Item</th>
+        <th scope="col">Amount (INR)</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Rent</td>
+        <td>6000</td>
+      </tr>
+      <tr>
+        <td>Food</td>
+        <td>3500</td>
+      </tr>
+      <tr>
+        <td>Transport</td>
+        <td>1000</td>
+      </tr>
+    </tbody>
+    <tfoot>
+      <tr>
+        <th scope="row">Total</th>
+        <td>10500</td>
+      </tr>
+    </tfoot>
+  </table>
+
+  <h2>3. colspan (a cell stretching across columns)</h2>
+  <table border="1" cellpadding="6">
+    <tr>
+      <th colspan="3">Student Marks</th>
+    </tr>
+    <tr>
+      <th>Subject</th>
+      <th>Marks</th>
+      <th>Grade</th>
+    </tr>
+    <tr>
+      <td>Maths</td>
+      <td>85</td>
+      <td>A</td>
+    </tr>
+    <tr>
+      <td>Science</td>
+      <td>72</td>
+      <td>B</td>
+    </tr>
+  </table>
+
+  <h2>4. rowspan (a cell stretching across rows) - Weekly timetable</h2>
+  <table border="1" cellpadding="6">
+    <tr>
+      <th>Day</th>
+      <th>Time</th>
+      <th>Subject</th>
+    </tr>
+    <tr>
+      <td rowspan="2">Monday</td>
+      <td>09:00 - 10:00</td>
+      <td>HTML</td>
+    </tr>
+    <tr>
+      <td>10:00 - 11:00</td>
+      <td>English</td>
+    </tr>
+    <tr>
+      <td rowspan="2">Tuesday</td>
+      <td>09:00 - 10:00</td>
+      <td>Maths</td>
+    </tr>
+    <tr>
+      <td>10:00 - 11:00</td>
+      <td>Science</td>
+    </tr>
+  </table>
+
+  <h2>5. Table with both rowspan and colspan</h2>
+  <table border="1" cellpadding="6">
+    <tr>
+      <th rowspan="2">Product</th>
+      <th colspan="2">Sales</th>
+    </tr>
+    <tr>
+      <th>Q1</th>
+      <th>Q2</th>
+    </tr>
+    <tr>
+      <td>Laptop</td>
+      <td>120</td>
+      <td>150</td>
+    </tr>
+    <tr>
+      <td>Phone</td>
+      <td>300</td>
+      <td>280</td>
+    </tr>
+  </table>
+
+  <h2>Styling note</h2>
+  <p>
+    Without CSS we only have old attributes like <code>border</code> and <code>cellpadding</code>.
+  </p>
+
+  <h2>Accessibility notes</h2>
+  <ul>
+    <li>Use <code>&lt;th&gt;</code> for headings, not bold <code>&lt;td&gt;</code>.</li>
+    <li>Use <code>scope="col"</code> or <code>scope="row"</code> so screen readers know what each heading covers.</li>
+    <li>Add a <code>&lt;caption&gt;</code> to describe the table.</li>
+    <li>Use tables only for data, never for page layout.</li>
+  </ul>
+
+  <p><a href="index.html">Back to home</a></p>
+</body>
+</html>

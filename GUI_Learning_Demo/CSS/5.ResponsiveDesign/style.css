@@ -1,0 +1,54 @@
+﻿
+/* Basic styles - Mobile first */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f1f5f9;
+}
+
+header {
+    background-color: #1e293b;
+    color: white;
+    padding: 1.5rem; /*1.5 *16 = 24 */
+    text-align: center;
+}
+
+    header h1 {
+        font-size: clamp(22px, 5vw, 36px);
+    }
+
+main {
+    width: 90%;
+    max-width: 1100px;
+    margin: 30px auto;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+
+.card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+/* Tablet */
+@media (min-width: 600px) {
+    .products {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* Desktop */
+@media (min-width: 900px) {
+    .products {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}

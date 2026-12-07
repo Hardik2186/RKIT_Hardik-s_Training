@@ -1,0 +1,124 @@
+﻿
+/* 1. Universal selector */
+* {
+    box-sizing: border-box;
+}
+
+/* 2. Element selector */
+body {
+    font-family: Arial, sans-serif;
+    color: #333;
+}
+
+/* 3. ID selector */
+#main-header {
+    background-color: navy;
+    color: white;
+    padding: 20px;
+}
+
+/* 4. Grouping selector */
+h2, h3 {
+    color: darkblue;
+}
+
+/* 5. Class selector */
+.employee {
+    border: 1px solid gray;
+    padding: 15px;
+    margin: 10px 0;
+}
+
+/* 6. Attribute selectors */
+input[type="text"] {
+    border: 2px solid blue;
+}
+
+input[type="email"] {
+    border: 2px solid green;
+}
+
+input[placeholder] {
+    padding: 8px;
+}
+
+/* 7. Descendant selector */
+.details p {
+    color: blue;
+}
+
+/* 8. Child selector */
+.details > p {
+    font-weight: bold;
+}
+
+/* 9. Adjacent sibling selector */
+.note + p {
+    color: red;
+}
+
+/* 10. General sibling selector */
+.note ~ p {
+    text-decoration: underline;
+}
+
+/* 11. Pseudo-classes */
+.action-button:hover {
+    background-color: navy;
+    color: white;
+}
+
+.action-button:active {
+    background-color: green;
+}
+
+input:focus {
+    outline: 2px solid orange;
+}
+
+.employee-list li:first-child {
+    color: blue;
+}
+
+.employee-list li:last-child {
+    color: red;
+}
+
+.employee-list li:nth-child(2n) {
+    background-color: lightgray;
+}
+
+/* 12. Pseudo-elements */
+.employee h3::before {
+    content: "Employee: ";
+}
+
+.employee p::first-letter {
+    font-weight: bold;
+}
+
+.employee-info::after {
+    content: "End of employee information";
+    display: block;
+    color: gray;
+    margin-top: 10px;
+}
+
+/* 13. Specificity */
+p {
+    color: green;
+}
+
+.priority-text {
+    color: blue;
+}
+
+#priority {
+    color: red;
+}
+
+/* Footer */
+footer {
+    background-color: lightgray;
+    padding: 15px;
+}

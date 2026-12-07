@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<!-- The line above tells the browser this is an HTML5 document -->
+<html lang="en">
+<head>
+  <!-- <head> holds information ABOUT the page; nothing here is shown in the page body -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A practice page for learning the basic structure of HTML.">
+  <title>Introduction to HTML</title>
+</head>
+<body>
+  <!-- <body> holds everything you see on the page -->
+
+  <h1>What is HTML?</h1>
+  <p>
+    HTML stands for <strong>HyperText Markup Language</strong>.
+    It is used to describe the <em>structure</em> of a web page.
+  </p>
+
+  <h2>Basic structure of an HTML page</h2>
+  <ol>
+<!--
+    <code> - it represent character as computer syntex rather than just normal spoken word    
+    It help machine/browser to stop auto translation, improves screen reader pronunciation
+-->
+    <li><code>&lt;!DOCTYPE html&gt;</code> - declares the HTML version (HTML5)</li>
+    <li><code>&lt;html&gt;</code> - the root element</li>
+    <li><code>&lt;head&gt;</code> - metadata, title, character set</li>
+    <li><code>&lt;body&gt;</code> - the visible content</li>
+  </ol>
+
+  <h2>Headings (h1 to h6)</h2>
+  <h1>Heading 1</h1>
+  <h2>Heading 2</h2>
+  <h3>Heading 3</h3>
+  <h4>Heading 4</h4>
+  <h5>Heading 5</h5>
+  <h6>Heading 6</h6>
+
+  <h2>Text formatting</h2>
+  <p>This is a normal paragraph.</p>
+  <p><b>Bold</b>, <i>italic</i>, <u>underlined</u>, <mark>highlighted</mark>, <small>small</small>.</p>
+  <p>H<sub>2</sub>O is water. E = mc<sup>2</sup> is a famous equation.</p>
+  <p>First line.<br>Second line (using a line break).</p>
+  <hr>
+
+  <h2>Lists</h2>
+  <h3>Unordered list</h3>
+  <ul>
+    <li>HTML</li>
+    <li>CSS</li>
+    <li>JavaScript</li>
+  </ul>
+
+  <h3>Ordered list</h3>
+  <ol>
+    <li>Learn HTML</li>
+    <li>Learn CSS</li>
+    <li>Learn JavaScript</li>
+  </ol>
+
+    <!-- normally we use it in key-value metadata, list of definitions -->
+  <h3>Description list</h3>
+  <dl>
+    <dt>HTML</dt>
+    <dd>Structure of the page</dd>
+    <dt>CSS</dt>
+    <dd>Style of the page</dd>
+    <dt>JavaScript</dt>
+    <dd>Behaviour of the page</dd>
+  </dl>
+
+  <h2>Links</h2>
+  <p><a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank">MDN HTML Docs (opens in a new tab)</a></p>
+  <p><a href="index.html">Back to the home page (local link)</a></p> <!--<a> is inline tag that's why we have write it in <p>-->
+
+  <h2>Comments</h2>
+  <!-- This is a comment. Browsers do not display it. -->
+  <p>There is a comment hidden above this line. View the source to find it.</p>
+
+  <h2>Versions of HTML (quick note)</h2>
+  <ul>
+    <li>HTML 1.0 (1991) - first version</li>
+    <li>HTML 4.01 (1999) - long-lived standard</li>
+    <li>XHTML (2000) - stricter XML-based version</li>
+    <li>HTML5 (2014) - current standard: semantic tags, audio, video, forms</li>
+  </ul>
+
+</body>
+</html>
