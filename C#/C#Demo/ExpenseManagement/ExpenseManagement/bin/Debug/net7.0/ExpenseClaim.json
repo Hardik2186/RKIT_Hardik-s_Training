@@ -1,0 +1,20 @@
+{
+  "claim_id": 101,
+  "user_id": 5,
+  "event_id": 10,
+  "category_id": 2,
+  "amount": 2500.75,
+  "expenseDate": "2026-08-18T00:00:00",
+  "currentStatus": "Submitted",
+  "createdDate": "2026-08-18T10:30:00",
+  "user": {
+    "userID": 5,
+    "userName": "Hardik",
+    "department": "IT"
+  },
+  "documents": [
+    "hotel.pdf",
+    "food.pdf",
+    "taxi.pdf"
+  ]
+}

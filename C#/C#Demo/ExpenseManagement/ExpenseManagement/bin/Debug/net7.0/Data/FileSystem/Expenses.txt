@@ -1,0 +1,5 @@
+ExpenseId: 101, Category: Travel, Amount: 500
+ExpenseId: 102, Category: Food, Amount: 300
+
+ExpenseId: 103, Category: Hotel, Amount: 1500ExpenseId: 104, Category: Food, Amount: 700
+ExpenseId: 105, Category: Travel, Amount: 1200

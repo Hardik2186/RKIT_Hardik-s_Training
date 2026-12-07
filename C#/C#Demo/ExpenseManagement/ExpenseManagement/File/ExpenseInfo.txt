@@ -1,0 +1,1 @@
+ExpenseId: 101, Category: Travel, Amount: 500

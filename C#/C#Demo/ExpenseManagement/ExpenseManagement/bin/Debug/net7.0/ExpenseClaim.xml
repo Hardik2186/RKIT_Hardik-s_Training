@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ExpenseClaim xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <ClaimID>101</ClaimID>
+  <UserID>5</UserID>
+  <EventID>10</EventID>
+  <CategoryID>2</CategoryID>
+  <Amount>2500.75</Amount>
+  <ExpenseDate>2026-08-18T00:00:00</ExpenseDate>
+  <CurrentStatus>Submitted</CurrentStatus>
+  <CreatedDate>2026-08-18T10:30:00</CreatedDate>
+  <User>
+    <UserID>5</UserID>
+    <UserName>Hardik</UserName>
+    <Department>IT</Department>
+  </User>
+  <Documents>
+    <Document>hotel.pdf</Document>
+    <Document>food.pdf</Document>
+    <Document>taxi.pdf</Document>
+  </Documents>
+</ExpenseClaim>
