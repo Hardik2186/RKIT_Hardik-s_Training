@@ -1,0 +1,15 @@
+CREATE DATABASE Crud;
+USE Crud;
+
+CREATE TABLE Employee(
+	EmployeeID INT PRIMARY KEY,
+	EmployeeName VARCHAR(30) NOT NULL,
+    Email VARCHAR(20) UNIQUE,
+    Salary DECIMAL(10,2) NOT NULL
+);
+
+SELECT *
+FROM Employee;
+
+
+

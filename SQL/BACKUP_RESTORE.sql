@@ -1,0 +1,11 @@
+CREATE DATABASE restore_db;
+
+USE expense_db;
+
+-- error
+SELECT *
+INTO OUTFILE '%USERPROFILE%/Desktop/users.csv'
+FIELDS TERMINATED BY ','
+ENCLOSED BY '"'
+LINES TERMINATED BY '\n'
+FROM Users;
